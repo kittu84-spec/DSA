@@ -12,7 +12,7 @@ Synced automatically by SolveBase.
 
 ## Codeforces
 
-Solutions by [Codeforces](https://codeforces.com/profile/), organized by difficulty rating.
+Solutions by [Vanshika_1012](https://codeforces.com/profile/Vanshika_1012), organized by difficulty rating.
 
 **Solved: 0**
 
